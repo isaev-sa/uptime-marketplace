@@ -1,0 +1,13 @@
+{
+  "name": "uptime-toolkit",
+  "version": "0.1.0",
+  "description": "Проектные скиллы для разработки uptime-app.",
+  "interface": {
+    "displayName": "Uptime Toolkit",
+    "shortDescription": "Рабочие процессы uptime-app",
+    "longDescription": "Проектные скиллы для ревью, коммитов, стендапа, документации API и проверки интерфейса.",
+    "developerName": "Uptime App",
+    "category": "Productivity",
+    "capabilities": []
+  }
+}
